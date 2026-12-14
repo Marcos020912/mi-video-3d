@@ -1,5 +1,6 @@
 import { Composition, staticFile } from "remotion";
 import { Scene, myCompSchema } from "./Scene";
+import { RobotScene } from "./RobotScene";
 import { getMediaMetadata } from "./helpers/get-media-metadata";
 
 // Welcome to the Remotion Three Starter Kit!
@@ -51,6 +52,14 @@ export const RemotionRoot: React.FC = () => {
             },
           };
         }}
+      />
+      <Composition
+        id="RobotWave"
+        component={RobotScene}
+        fps={30}
+        durationInFrames={150}
+        width={1080}
+        height={1080}
       />
     </>
   );

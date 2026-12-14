@@ -8,5 +8,6 @@
 import { Config } from "@remotion/cli/config";
 
 Config.setRspack(true);
-Config.setChromiumOpenGlRenderer("angle");
+// Software WebGL keeps headless 3D renders working without GPU acceleration.
+Config.setChromiumOpenGlRenderer("swangle");
 Config.setVideoImageFormat("jpeg");
